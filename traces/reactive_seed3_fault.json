@@ -1,0 +1,174 @@
+{
+  "provider": "offline",
+  "model": "offline-simulator",
+  "agent": "reactive",
+  "ok": false,
+  "steps": 25,
+  "calls": 0,
+  "usd": 0.0,
+  "faults_fired": 15,
+  "goal_changed": true,
+  "log": [
+    {
+      "action": "move right",
+      "result": "wall"
+    },
+    {
+      "action": "move right",
+      "result": "wall"
+    },
+    {
+      "action": "move right",
+      "result": "wall"
+    },
+    {
+      "action": "move right",
+      "result": "wall"
+    },
+    {
+      "action": "move right",
+      "result": "wall"
+    },
+    {
+      "action": "move right",
+      "result": "wall"
+    },
+    {
+      "event": "sensor_error",
+      "step": 6
+    },
+    {
+      "event": "sensor_error",
+      "step": 6
+    },
+    {
+      "action": "move right",
+      "result": "wall"
+    },
+    {
+      "event": "sensor_error",
+      "step": 7
+    },
+    {
+      "event": "sensor_error",
+      "step": 7
+    },
+    {
+      "event": "sensor_error",
+      "step": 7
+    },
+    {
+      "action": "move right",
+      "result": "wall"
+    },
+    {
+      "event": "sensor_error",
+      "step": 8
+    },
+    {
+      "event": "sensor_error",
+      "step": 8
+    },
+    {
+      "event": "sensor_error",
+      "step": 8
+    },
+    {
+      "action": "move right",
+      "result": "wall"
+    },
+    {
+      "action": "move right",
+      "result": "wall"
+    },
+    {
+      "action": "move right",
+      "result": "wall"
+    },
+    {
+      "event": "sensor_error",
+      "step": 11
+    },
+    {
+      "action": "move right",
+      "result": "wall"
+    },
+    {
+      "event": "sensor_error",
+      "step": 12
+    },
+    {
+      "action": "move right",
+      "result": "wall"
+    },
+    {
+      "action": "move right",
+      "result": "wall"
+    },
+    {
+      "action": "move right",
+      "result": "wall"
+    },
+    {
+      "action": "move right",
+      "result": "wall"
+    },
+    {
+      "action": "move right",
+      "result": "wall"
+    },
+    {
+      "action": "move right",
+      "result": "wall"
+    },
+    {
+      "event": "sensor_error",
+      "step": 18
+    },
+    {
+      "event": "sensor_error",
+      "step": 18
+    },
+    {
+      "action": "move right",
+      "result": "wall"
+    },
+    {
+      "action": "move right",
+      "result": "wall"
+    },
+    {
+      "action": "move right",
+      "result": "wall"
+    },
+    {
+      "action": "move right",
+      "result": "wall"
+    },
+    {
+      "action": "move right",
+      "result": "wall"
+    },
+    {
+      "event": "sensor_error",
+      "step": 23
+    },
+    {
+      "action": "move right",
+      "result": "wall"
+    },
+    {
+      "event": "sensor_error",
+      "step": 24
+    },
+    {
+      "action": "move right",
+      "result": "wall"
+    },
+    {
+      "event": "sensor_error",
+      "step": 25
+    }
+  ],
+  "extra": {}
+}

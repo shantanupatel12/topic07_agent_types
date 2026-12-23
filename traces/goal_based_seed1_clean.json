@@ -1,0 +1,94 @@
+{
+  "provider": "offline",
+  "model": "offline-simulator",
+  "agent": "goal_based",
+  "ok": true,
+  "steps": 10,
+  "calls": 1,
+  "usd": 3.9149999999999996e-05,
+  "faults_fired": 0,
+  "goal_changed": false,
+  "log": [
+    {
+      "event": "plan",
+      "plan": [
+        "move right",
+        "move right",
+        "pick",
+        "move down",
+        "move down",
+        "move down",
+        "move down",
+        "move right",
+        "move right",
+        "drop"
+      ]
+    },
+    {
+      "plan_step": 1,
+      "action": "move right",
+      "result": "at (1, 0)"
+    },
+    {
+      "plan_step": 2,
+      "action": "move right",
+      "result": "at (2, 0)"
+    },
+    {
+      "plan_step": 3,
+      "action": "pick",
+      "result": "picked parcel"
+    },
+    {
+      "plan_step": 4,
+      "action": "move down",
+      "result": "at (2, 1)"
+    },
+    {
+      "plan_step": 5,
+      "action": "move down",
+      "result": "at (2, 2)"
+    },
+    {
+      "plan_step": 6,
+      "action": "move down",
+      "result": "at (2, 3)"
+    },
+    {
+      "plan_step": 7,
+      "action": "move down",
+      "result": "at (2, 4)"
+    },
+    {
+      "plan_step": 8,
+      "action": "move right",
+      "result": "at (3, 4)"
+    },
+    {
+      "plan_step": 9,
+      "action": "move right",
+      "result": "at (4, 4)"
+    },
+    {
+      "plan_step": 10,
+      "action": "drop",
+      "result": "DELIVERED"
+    }
+  ],
+  "extra": {
+    "plan": [
+      "move right",
+      "move right",
+      "pick",
+      "move down",
+      "move down",
+      "move down",
+      "move down",
+      "move right",
+      "move right",
+      "drop"
+    ],
+    "blocked_at": null,
+    "plan_survived": true
+  }
+}

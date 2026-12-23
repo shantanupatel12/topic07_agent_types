@@ -1,0 +1,134 @@
+{
+  "provider": "offline",
+  "model": "offline-simulator",
+  "agent": "reactive",
+  "ok": false,
+  "steps": 30,
+  "calls": 0,
+  "usd": 0.0,
+  "faults_fired": 0,
+  "goal_changed": false,
+  "log": [
+    {
+      "action": "move right",
+      "result": "at (1, 0)"
+    },
+    {
+      "action": "move right",
+      "result": "wall"
+    },
+    {
+      "action": "move right",
+      "result": "wall"
+    },
+    {
+      "action": "move right",
+      "result": "wall"
+    },
+    {
+      "action": "move right",
+      "result": "wall"
+    },
+    {
+      "action": "move right",
+      "result": "wall"
+    },
+    {
+      "action": "move right",
+      "result": "wall"
+    },
+    {
+      "action": "move right",
+      "result": "wall"
+    },
+    {
+      "action": "move right",
+      "result": "wall"
+    },
+    {
+      "action": "move right",
+      "result": "wall"
+    },
+    {
+      "action": "move right",
+      "result": "wall"
+    },
+    {
+      "action": "move right",
+      "result": "wall"
+    },
+    {
+      "action": "move right",
+      "result": "wall"
+    },
+    {
+      "action": "move right",
+      "result": "wall"
+    },
+    {
+      "action": "move right",
+      "result": "wall"
+    },
+    {
+      "action": "move right",
+      "result": "wall"
+    },
+    {
+      "action": "move right",
+      "result": "wall"
+    },
+    {
+      "action": "move right",
+      "result": "wall"
+    },
+    {
+      "action": "move right",
+      "result": "wall"
+    },
+    {
+      "action": "move right",
+      "result": "wall"
+    },
+    {
+      "action": "move right",
+      "result": "wall"
+    },
+    {
+      "action": "move right",
+      "result": "wall"
+    },
+    {
+      "action": "move right",
+      "result": "wall"
+    },
+    {
+      "action": "move right",
+      "result": "wall"
+    },
+    {
+      "action": "move right",
+      "result": "wall"
+    },
+    {
+      "action": "move right",
+      "result": "wall"
+    },
+    {
+      "action": "move right",
+      "result": "wall"
+    },
+    {
+      "action": "move right",
+      "result": "wall"
+    },
+    {
+      "action": "move right",
+      "result": "wall"
+    },
+    {
+      "action": "move right",
+      "result": "wall"
+    }
+  ],
+  "extra": {}
+}

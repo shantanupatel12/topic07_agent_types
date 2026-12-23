@@ -1,0 +1,85 @@
+{
+  "provider": "offline",
+  "model": "offline-simulator",
+  "agent": "goal_based",
+  "ok": false,
+  "steps": 5,
+  "calls": 1,
+  "usd": 5.88e-05,
+  "faults_fired": 0,
+  "goal_changed": false,
+  "log": [
+    {
+      "event": "plan",
+      "plan": [
+        "move down",
+        "move down",
+        "move down",
+        "move down",
+        "move right",
+        "move right",
+        "move up",
+        "move up",
+        "move up",
+        "move up",
+        "move right",
+        "move right",
+        "move down",
+        "move down",
+        "pick",
+        "move down",
+        "move down",
+        "drop"
+      ]
+    },
+    {
+      "plan_step": 1,
+      "action": "move down",
+      "result": "at (0, 1)"
+    },
+    {
+      "plan_step": 2,
+      "action": "move down",
+      "result": "at (0, 2)"
+    },
+    {
+      "plan_step": 3,
+      "action": "move down",
+      "result": "at (0, 3)"
+    },
+    {
+      "plan_step": 4,
+      "action": "move down",
+      "result": "at (0, 4)"
+    },
+    {
+      "plan_step": 5,
+      "action": "move right",
+      "result": "locked: needs red_key"
+    }
+  ],
+  "extra": {
+    "plan": [
+      "move down",
+      "move down",
+      "move down",
+      "move down",
+      "move right",
+      "move right",
+      "move up",
+      "move up",
+      "move up",
+      "move up",
+      "move right",
+      "move right",
+      "move down",
+      "move down",
+      "pick",
+      "move down",
+      "move down",
+      "drop"
+    ],
+    "blocked_at": "step 5 'move right': locked: needs red_key",
+    "plan_survived": false
+  }
+}

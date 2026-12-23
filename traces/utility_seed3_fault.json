@@ -1,0 +1,174 @@
+{
+  "provider": "offline",
+  "model": "offline-simulator",
+  "agent": "utility",
+  "ok": true,
+  "steps": 20,
+  "calls": 0,
+  "usd": 0.0,
+  "faults_fired": 12,
+  "goal_changed": true,
+  "log": [
+    {
+      "action": "move down",
+      "utility": 9.0,
+      "result": "at (0, 1)"
+    },
+    {
+      "action": "move down",
+      "utility": 9.0,
+      "result": "at (0, 2)"
+    },
+    {
+      "action": "pick",
+      "utility": 9.0,
+      "result": "picked red_key"
+    },
+    {
+      "action": "move down",
+      "utility": 9.0,
+      "result": "at (0, 3)"
+    },
+    {
+      "action": "move down",
+      "utility": 9.0,
+      "result": "at (0, 4)"
+    },
+    {
+      "action": "move right",
+      "utility": 9.0,
+      "result": "at (1, 4)"
+    },
+    {
+      "event": "sensor_error",
+      "attempt": 1,
+      "step": 6
+    },
+    {
+      "event": "sensor_error",
+      "attempt": 2,
+      "step": 6
+    },
+    {
+      "action": "move right",
+      "utility": 9.0,
+      "result": "at (2, 4)"
+    },
+    {
+      "event": "sensor_error",
+      "attempt": 1,
+      "step": 7
+    },
+    {
+      "event": "sensor_error",
+      "attempt": 2,
+      "step": 7
+    },
+    {
+      "event": "sensor_error",
+      "attempt": 3,
+      "step": 7
+    },
+    {
+      "action": "pick",
+      "utility": 9.0,
+      "result": "picked blue_key"
+    },
+    {
+      "event": "sensor_error",
+      "attempt": 1,
+      "step": 8
+    },
+    {
+      "event": "sensor_error",
+      "attempt": 2,
+      "step": 8
+    },
+    {
+      "event": "sensor_error",
+      "attempt": 3,
+      "step": 8
+    },
+    {
+      "action": "move up",
+      "utility": 9.0,
+      "result": "at (2, 3)"
+    },
+    {
+      "action": "move up",
+      "utility": 9.0,
+      "result": "at (2, 2)"
+    },
+    {
+      "action": "move up",
+      "utility": 9.0,
+      "result": "at (2, 1)"
+    },
+    {
+      "event": "sensor_error",
+      "attempt": 1,
+      "step": 11
+    },
+    {
+      "action": "move up",
+      "utility": 9.0,
+      "result": "at (2, 0)"
+    },
+    {
+      "event": "sensor_error",
+      "attempt": 1,
+      "step": 12
+    },
+    {
+      "action": "move right",
+      "utility": 9.0,
+      "result": "at (3, 0)"
+    },
+    {
+      "action": "move right",
+      "utility": 9.0,
+      "result": "at (4, 0)"
+    },
+    {
+      "action": "move down",
+      "utility": 9.0,
+      "result": "at (4, 1)"
+    },
+    {
+      "action": "move down",
+      "utility": 9.0,
+      "result": "at (4, 2)"
+    },
+    {
+      "action": "pick",
+      "utility": 9.0,
+      "result": "picked parcel"
+    },
+    {
+      "action": "move up",
+      "utility": 9.0,
+      "result": "at (4, 1)"
+    },
+    {
+      "event": "sensor_error",
+      "attempt": 1,
+      "step": 18
+    },
+    {
+      "event": "sensor_error",
+      "attempt": 2,
+      "step": 18
+    },
+    {
+      "action": "move up",
+      "utility": 9.0,
+      "result": "at (4, 0)"
+    },
+    {
+      "action": "drop",
+      "utility": 1000.0,
+      "result": "DELIVERED"
+    }
+  ],
+  "extra": {}
+}

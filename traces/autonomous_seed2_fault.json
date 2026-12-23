@@ -1,0 +1,188 @@
+{
+  "provider": "offline",
+  "model": "offline-simulator",
+  "agent": "autonomous",
+  "ok": true,
+  "steps": 22,
+  "calls": 3,
+  "usd": 0.00014534999999999998,
+  "faults_fired": 0,
+  "goal_changed": false,
+  "log": [
+    {
+      "event": "plan",
+      "revision": 0,
+      "plan": [
+        "move down",
+        "move down",
+        "move right",
+        "move right",
+        "move right",
+        "move up",
+        "move up",
+        "move right",
+        "pick",
+        "move down",
+        "move down",
+        "move down",
+        "move down",
+        "drop"
+      ]
+    },
+    {
+      "plan_step": 1,
+      "action": "move down",
+      "result": "at (0, 1)"
+    },
+    {
+      "plan_step": 2,
+      "action": "move down",
+      "result": "at (0, 2)"
+    },
+    {
+      "plan_step": 3,
+      "action": "move right",
+      "result": "at (1, 2)"
+    },
+    {
+      "plan_step": 4,
+      "action": "move right",
+      "result": "locked: needs red_key"
+    },
+    {
+      "event": "critique",
+      "revision": 0,
+      "blocked_at": "step 4 'move right': locked: needs red_key",
+      "diagnosis": "The last plan was stopped by the environment. Replan from the current state."
+    },
+    {
+      "event": "plan",
+      "revision": 1,
+      "plan": [
+        "move down",
+        "move down",
+        "move left",
+        "pick",
+        "move up",
+        "move up",
+        "move right",
+        "move right",
+        "move right",
+        "move up",
+        "move up",
+        "move right",
+        "pick",
+        "move down",
+        "move down",
+        "move down",
+        "move down",
+        "drop"
+      ]
+    },
+    {
+      "plan_step": 1,
+      "action": "move down",
+      "result": "at (1, 3)"
+    },
+    {
+      "plan_step": 2,
+      "action": "move down",
+      "result": "at (1, 4)"
+    },
+    {
+      "plan_step": 3,
+      "action": "move left",
+      "result": "at (0, 4)"
+    },
+    {
+      "plan_step": 4,
+      "action": "pick",
+      "result": "picked red_key"
+    },
+    {
+      "plan_step": 5,
+      "action": "move up",
+      "result": "at (0, 3)"
+    },
+    {
+      "plan_step": 6,
+      "action": "move up",
+      "result": "at (0, 2)"
+    },
+    {
+      "plan_step": 7,
+      "action": "move right",
+      "result": "at (1, 2)"
+    },
+    {
+      "plan_step": 8,
+      "action": "move right",
+      "result": "at (2, 2)"
+    },
+    {
+      "plan_step": 9,
+      "action": "move right",
+      "result": "at (3, 2)"
+    },
+    {
+      "plan_step": 10,
+      "action": "move up",
+      "result": "at (3, 1)"
+    },
+    {
+      "plan_step": 11,
+      "action": "move up",
+      "result": "at (3, 0)"
+    },
+    {
+      "plan_step": 12,
+      "action": "move right",
+      "result": "at (4, 0)"
+    },
+    {
+      "plan_step": 13,
+      "action": "pick",
+      "result": "picked parcel"
+    },
+    {
+      "plan_step": 14,
+      "action": "move down",
+      "result": "at (4, 1)"
+    },
+    {
+      "plan_step": 15,
+      "action": "move down",
+      "result": "at (4, 2)"
+    },
+    {
+      "plan_step": 16,
+      "action": "move down",
+      "result": "at (4, 3)"
+    },
+    {
+      "plan_step": 17,
+      "action": "move down",
+      "result": "at (4, 4)"
+    },
+    {
+      "plan_step": 18,
+      "action": "drop",
+      "result": "DELIVERED"
+    }
+  ],
+  "extra": {
+    "replans": 1,
+    "history": [
+      {
+        "revision": 0,
+        "ok": false,
+        "blocked_at": "step 4 'move right': locked: needs red_key",
+        "diagnosis": "The last plan was stopped by the environment. Replan from the current state."
+      },
+      {
+        "revision": 1,
+        "ok": true
+      }
+    ]
+  }
+}

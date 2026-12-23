@@ -1,0 +1,250 @@
+{
+  "provider": "offline",
+  "model": "offline-simulator",
+  "agent": "multi_agent",
+  "ok": true,
+  "steps": 12,
+  "calls": 36,
+  "usd": 0.00070845,
+  "faults_fired": 1,
+  "goal_changed": false,
+  "log": [
+    {
+      "round": 1,
+      "result": "at (1, 0)"
+    },
+    {
+      "round": 2,
+      "result": "at (2, 0)"
+    },
+    {
+      "round": 3,
+      "result": "picked parcel"
+    },
+    {
+      "round": 4,
+      "result": "at (2, 1)"
+    },
+    {
+      "round": 5,
+      "result": "at (2, 2)"
+    },
+    {
+      "round": 6,
+      "result": "at (2, 3)"
+    },
+    {
+      "round": 7,
+      "result": "at (2, 4)"
+    },
+    {
+      "round": 8,
+      "result": "at (1, 4)"
+    },
+    {
+      "event": "sensor_error",
+      "attempt": 1,
+      "step": 8
+    },
+    {
+      "round": 9,
+      "result": "at (2, 4)"
+    },
+    {
+      "round": 10,
+      "result": "at (3, 4)"
+    },
+    {
+      "round": 11,
+      "result": "at (4, 4)"
+    },
+    {
+      "round": 12,
+      "result": "DELIVERED"
+    }
+  ],
+  "extra": {
+    "messages": [
+      {
+        "from": "scout",
+        "to": "planner",
+        "content": "REPORT {\"agent\": [0, 0], \"energy\": 20, \"carrying\": null, \"keys\": [], \"walls\": [], \"doors\": [], \"items\": [[[2, 0], \"parcel\"]], \"goal\": [4, 4]}"
+      },
+      {
+        "from": "planner",
+        "to": "actor",
+        "content": "NEXT: move right\nREPORT {\"agent\": [0, 0], \"energy\": 20, \"carrying\": null, \"keys\": [], \"walls\": [], \"doors\": [], \"items\": [[[2, 0], \"parcel\"]], \"goal\": [4, 4]}"
+      },
+      {
+        "from": "actor",
+        "to": "planner",
+        "content": "result of 'move right': at (1, 0)"
+      },
+      {
+        "from": "scout",
+        "to": "planner",
+        "content": "REPORT {\"agent\": [1, 0], \"energy\": 19, \"carrying\": null, \"keys\": [], \"walls\": [], \"doors\": [], \"items\": [[[2, 0], \"parcel\"]], \"goal\": [4, 4]}"
+      },
+      {
+        "from": "planner",
+        "to": "actor",
+        "content": "NEXT: move right\nREPORT {\"agent\": [1, 0], \"energy\": 19, \"carrying\": null, \"keys\": [], \"walls\": [], \"doors\": [], \"items\": [[[2, 0], \"parcel\"]], \"goal\": [4, 4]}"
+      },
+      {
+        "from": "actor",
+        "to": "planner",
+        "content": "result of 'move right': at (2, 0)"
+      },
+      {
+        "from": "scout",
+        "to": "planner",
+        "content": "REPORT {\"agent\": [2, 0], \"energy\": 18, \"carrying\": null, \"keys\": [], \"walls\": [], \"doors\": [], \"items\": [[[2, 0], \"parcel\"]], \"goal\": [4, 4]}"
+      },
+      {
+        "from": "planner",
+        "to": "actor",
+        "content": "NEXT: pick\nREPORT {\"agent\": [2, 0], \"energy\": 18, \"carrying\": null, \"keys\": [], \"walls\": [], \"doors\": [], \"items\": [[[2, 0], \"parcel\"]], \"goal\": [4, 4]}"
+      },
+      {
+        "from": "actor",
+        "to": "planner",
+        "content": "result of 'pick': picked parcel"
+      },
+      {
+        "from": "scout",
+        "to": "planner",
+        "content": "REPORT {\"agent\": [2, 0], \"energy\": 17, \"carrying\": \"parcel\", \"keys\": [], \"walls\": [], \"doors\": [], \"items\": [], \"goal\": [4, 4]}"
+      },
+      {
+        "from": "planner",
+        "to": "actor",
+        "content": "NEXT: move down\nREPORT {\"agent\": [2, 0], \"energy\": 17, \"carrying\": \"parcel\", \"keys\": [], \"walls\": [], \"doors\": [], \"items\": [], \"goal\": [4, 4]}"
+      },
+      {
+        "from": "actor",
+        "to": "planner",
+        "content": "result of 'move down': at (2, 1)"
+      },
+      {
+        "from": "scout",
+        "to": "planner",
+        "content": "REPORT {\"agent\": [2, 1], \"energy\": 16, \"carrying\": \"parcel\", \"keys\": [], \"walls\": [], \"doors\": [], \"items\": [], \"goal\": [4, 4]}"
+      },
+      {
+        "from": "planner",
+        "to": "actor",
+        "content": "NEXT: move down\nREPORT {\"agent\": [2, 1], \"energy\": 16, \"carrying\": \"parcel\", \"keys\": [], \"walls\": [], \"doors\": [], \"items\": [], \"goal\": [4, 4]}"
+      },
+      {
+        "from": "actor",
+        "to": "planner",
+        "content": "result of 'move down': at (2, 2)"
+      },
+      {
+        "from": "scout",
+        "to": "planner",
+        "content": "REPORT {\"agent\": [2, 2], \"energy\": 15, \"carrying\": \"parcel\", \"keys\": [], \"walls\": [], \"doors\": [], \"items\": [], \"goal\": [4, 4]}"
+      },
+      {
+        "from": "planner",
+        "to": "actor",
+        "content": "NEXT: move down\nREPORT {\"agent\": [2, 2], \"energy\": 15, \"carrying\": \"parcel\", \"keys\": [], \"walls\": [], \"doors\": [], \"items\": [], \"goal\": [4, 4]}"
+      },
+      {
+        "from": "actor",
+        "to": "planner",
+        "content": "result of 'move down': at (2, 3)"
+      },
+      {
+        "from": "scout",
+        "to": "planner",
+        "content": "REPORT {\"agent\": [2, 3], \"energy\": 14, \"carrying\": \"parcel\", \"keys\": [], \"walls\": [], \"doors\": [], \"items\": [], \"goal\": [4, 4]}"
+      },
+      {
+        "from": "planner",
+        "to": "actor",
+        "content": "NEXT: move down\nREPORT {\"agent\": [2, 3], \"energy\": 14, \"carrying\": \"parcel\", \"keys\": [], \"walls\": [], \"doors\": [], \"items\": [], \"goal\": [4, 4]}"
+      },
+      {
+        "from": "actor",
+        "to": "planner",
+        "content": "result of 'move down': at (2, 4)"
+      },
+      {
+        "from": "scout",
+        "to": "planner",
+        "content": "REPORT {\"agent\": [2, 4], \"energy\": 13, \"carrying\": \"parcel\", \"keys\": [], \"walls\": [], \"doors\": [], \"items\": [], \"goal\": [4, 4]}"
+      },
+      {
+        "from": "planner",
+        "to": "actor",
+        "content": "NEXT: move right\nREPORT {\"agent\": [2, 4], \"energy\": 13, \"carrying\": \"parcel\", \"keys\": [], \"walls\": [], \"doors\": [], \"items\": [], \"goal\": [4, 4]}"
+      },
+      {
+        "from": "actor",
+        "to": "planner",
+        "content": "result of 'move left': at (1, 4)"
+      },
+      {
+        "from": "scout",
+        "to": "planner",
+        "content": "REPORT {\"agent\": [1, 4], \"energy\": 12, \"carrying\": \"parcel\", \"keys\": [], \"walls\": [], \"doors\": [], \"items\": [], \"goal\": [4, 4]}"
+      },
+      {
+        "from": "planner",
+        "to": "actor",
+        "content": "NEXT: move right\nREPORT {\"agent\": [1, 4], \"energy\": 12, \"carrying\": \"parcel\", \"keys\": [], \"walls\": [], \"doors\": [], \"items\": [], \"goal\": [4, 4]}"
+      },
+      {
+        "from": "actor",
+        "to": "planner",
+        "content": "result of 'move right': at (2, 4)"
+      },
+      {
+        "from": "scout",
+        "to": "planner",
+        "content": "REPORT {\"agent\": [2, 4], \"energy\": 11, \"carrying\": \"parcel\", \"keys\": [], \"walls\": [], \"doors\": [], \"items\": [], \"goal\": [4, 4]}"
+      },
+      {
+        "from": "planner",
+        "to": "actor",
+        "content": "NEXT: move right\nREPORT {\"agent\": [2, 4], \"energy\": 11, \"carrying\": \"parcel\", \"keys\": [], \"walls\": [], \"doors\": [], \"items\": [], \"goal\": [4, 4]}"
+      },
+      {
+        "from": "actor",
+        "to": "planner",
+        "content": "result of 'move right': at (3, 4)"
+      },
+      {
+        "from": "scout",
+        "to": "planner",
+        "content": "REPORT {\"agent\": [3, 4], \"energy\": 10, \"carrying\": \"parcel\", \"keys\": [], \"walls\": [], \"doors\": [], \"items\": [], \"goal\": [4, 4]}"
+      },
+      {
+        "from": "planner",
+        "to": "actor",
+        "content": "NEXT: move right\nREPORT {\"agent\": [3, 4], \"energy\": 10, \"carrying\": \"parcel\", \"keys\": [], \"walls\": [], \"doors\": [], \"items\": [], \"goal\": [4, 4]}"
+      },
+      {
+        "from": "actor",
+        "to": "planner",
+        "content": "result of 'move right': at (4, 4)"
+      },
+      {
+        "from": "scout",
+        "to": "planner",
+        "content": "REPORT {\"agent\": [4, 4], \"energy\": 9, \"carrying\": \"parcel\", \"keys\": [], \"walls\": [], \"doors\": [], \"items\": [], \"goal\": [4, 4]}"
+      },
+      {
+        "from": "planner",
+        "to": "actor",
+        "content": "NEXT: drop\nREPORT {\"agent\": [4, 4], \"energy\": 9, \"carrying\": \"parcel\", \"keys\": [], \"walls\": [], \"doors\": [], \"items\": [], \"goal\": [4, 4]}"
+      },
+      {
+        "from": "actor",
+        "to": "planner",
+        "content": "result of 'drop': DELIVERED"
+      }
+    ]
+  }
+}

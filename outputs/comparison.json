@@ -1,0 +1,604 @@
+{
+  "provider": "offline",
+  "model": "offline-simulator",
+  "runs_per_cell": 10,
+  "overall": {
+    "reactive": {
+      "runs": 60,
+      "success_rate": 0.3333333333333333,
+      "mean_steps_success": 10.0,
+      "mean_calls": 0.0,
+      "usd_per_task": 0.0,
+      "disturbed_runs": 28,
+      "recovery_rate": 0.2857142857142857,
+      "success_clean": 0.3333333333333333,
+      "success_fault": 0.3333333333333333
+    },
+    "goal_based": {
+      "runs": 60,
+      "success_rate": 0.4,
+      "mean_steps_success": 11.58,
+      "mean_calls": 1.0,
+      "usd_per_task": 4.938999999999999e-05,
+      "disturbed_runs": 2,
+      "recovery_rate": 0.0,
+      "success_clean": 0.43333333333333335,
+      "success_fault": 0.36666666666666664
+    },
+    "autonomous": {
+      "runs": 60,
+      "success_rate": 1.0,
+      "mean_steps_success": 19.4,
+      "mean_calls": 2.47,
+      "usd_per_task": 0.00011899999999999999,
+      "disturbed_runs": 10,
+      "recovery_rate": 1.0,
+      "success_clean": 1.0,
+      "success_fault": 1.0
+    },
+    "multi_agent": {
+      "runs": 60,
+      "success_rate": 0.9833333333333333,
+      "mean_steps_success": 17.44,
+      "mean_calls": 52.05,
+      "usd_per_task": 0.0013717825000000002,
+      "disturbed_runs": 29,
+      "recovery_rate": 0.9655172413793104,
+      "success_clean": 1.0,
+      "success_fault": 0.9666666666666667
+    },
+    "utility": {
+      "runs": 60,
+      "success_rate": 0.9833333333333333,
+      "mean_steps_success": 16.29,
+      "mean_calls": 0.0,
+      "usd_per_task": 0.0,
+      "disturbed_runs": 28,
+      "recovery_rate": 0.9642857142857143,
+      "success_clean": 1.0,
+      "success_fault": 0.9666666666666667
+    }
+  },
+  "cells": [
+    {
+      "agent": "reactive",
+      "seed": 1,
+      "faults": false,
+      "runs": 10,
+      "success_rate": 1.0,
+      "mean_steps_success": 10.0,
+      "mean_calls": 0.0,
+      "usd_per_task": 0.0,
+      "disturbed_runs": 0,
+      "recovery_rate": null
+    },
+    {
+      "agent": "reactive",
+      "seed": 1,
+      "faults": true,
+      "runs": 10,
+      "success_rate": 1.0,
+      "mean_steps_success": 10.0,
+      "mean_calls": 0.0,
+      "usd_per_task": 0.0,
+      "disturbed_runs": 8,
+      "recovery_rate": 1.0
+    },
+    {
+      "agent": "reactive",
+      "seed": 2,
+      "faults": false,
+      "runs": 10,
+      "success_rate": 0.0,
+      "mean_steps_success": null,
+      "mean_calls": 0.0,
+      "usd_per_task": 0.0,
+      "disturbed_runs": 0,
+      "recovery_rate": null
+    },
+    {
+      "agent": "reactive",
+      "seed": 2,
+      "faults": true,
+      "runs": 10,
+      "success_rate": 0.0,
+      "mean_steps_success": null,
+      "mean_calls": 0.0,
+      "usd_per_task": 0.0,
+      "disturbed_runs": 10,
+      "recovery_rate": 0.0
+    },
+    {
+      "agent": "reactive",
+      "seed": 3,
+      "faults": false,
+      "runs": 10,
+      "success_rate": 0.0,
+      "mean_steps_success": null,
+      "mean_calls": 0.0,
+      "usd_per_task": 0.0,
+      "disturbed_runs": 0,
+      "recovery_rate": null
+    },
+    {
+      "agent": "reactive",
+      "seed": 3,
+      "faults": true,
+      "runs": 10,
+      "success_rate": 0.0,
+      "mean_steps_success": null,
+      "mean_calls": 0.0,
+      "usd_per_task": 0.0,
+      "disturbed_runs": 10,
+      "recovery_rate": 0.0
+    },
+    {
+      "agent": "goal_based",
+      "seed": 1,
+      "faults": false,
+      "runs": 10,
+      "success_rate": 1.0,
+      "mean_steps_success": 10.0,
+      "mean_calls": 1.0,
+      "usd_per_task": 3.9149999999999996e-05,
+      "disturbed_runs": 0,
+      "recovery_rate": null
+    },
+    {
+      "agent": "goal_based",
+      "seed": 1,
+      "faults": true,
+      "runs": 10,
+      "success_rate": 1.0,
+      "mean_steps_success": 10.0,
+      "mean_calls": 1.0,
+      "usd_per_task": 3.9149999999999996e-05,
+      "disturbed_runs": 0,
+      "recovery_rate": null
+    },
+    {
+      "agent": "goal_based",
+      "seed": 2,
+      "faults": false,
+      "runs": 10,
+      "success_rate": 0.1,
+      "mean_steps_success": 19.0,
+      "mean_calls": 1.0,
+      "usd_per_task": 4.9739999999999995e-05,
+      "disturbed_runs": 0,
+      "recovery_rate": null
+    },
+    {
+      "agent": "goal_based",
+      "seed": 2,
+      "faults": true,
+      "runs": 10,
+      "success_rate": 0.1,
+      "mean_steps_success": 19.0,
+      "mean_calls": 1.0,
+      "usd_per_task": 4.9739999999999995e-05,
+      "disturbed_runs": 0,
+      "recovery_rate": null
+    },
+    {
+      "agent": "goal_based",
+      "seed": 3,
+      "faults": false,
+      "runs": 10,
+      "success_rate": 0.2,
+      "mean_steps_success": 20.0,
+      "mean_calls": 1.0,
+      "usd_per_task": 5.928e-05,
+      "disturbed_runs": 0,
+      "recovery_rate": null
+    },
+    {
+      "agent": "goal_based",
+      "seed": 3,
+      "faults": true,
+      "runs": 10,
+      "success_rate": 0.0,
+      "mean_steps_success": null,
+      "mean_calls": 1.0,
+      "usd_per_task": 5.928e-05,
+      "disturbed_runs": 2,
+      "recovery_rate": 0.0
+    },
+    {
+      "agent": "autonomous",
+      "seed": 1,
+      "faults": false,
+      "runs": 10,
+      "success_rate": 1.0,
+      "mean_steps_success": 10.0,
+      "mean_calls": 1.0,
+      "usd_per_task": 3.9149999999999996e-05,
+      "disturbed_runs": 0,
+      "recovery_rate": null
+    },
+    {
+      "agent": "autonomous",
+      "seed": 1,
+      "faults": true,
+      "runs": 10,
+      "success_rate": 1.0,
+      "mean_steps_success": 10.0,
+      "mean_calls": 1.0,
+      "usd_per_task": 3.9149999999999996e-05,
+      "disturbed_runs": 0,
+      "recovery_rate": null
+    },
+    {
+      "agent": "autonomous",
+      "seed": 2,
+      "faults": false,
+      "runs": 10,
+      "success_rate": 1.0,
+      "mean_steps_success": 21.7,
+      "mean_calls": 2.8,
+      "usd_per_task": 0.000136545,
+      "disturbed_runs": 0,
+      "recovery_rate": null
+    },
+    {
+      "agent": "autonomous",
+      "seed": 2,
+      "faults": true,
+      "runs": 10,
+      "success_rate": 1.0,
+      "mean_steps_success": 21.7,
+      "mean_calls": 2.8,
+      "usd_per_task": 0.000136545,
+      "disturbed_runs": 0,
+      "recovery_rate": null
+    },
+    {
+      "agent": "autonomous",
+      "seed": 3,
+      "faults": false,
+      "runs": 10,
+      "success_rate": 1.0,
+      "mean_steps_success": 24.0,
+      "mean_calls": 2.6,
+      "usd_per_task": 0.00014195999999999998,
+      "disturbed_runs": 0,
+      "recovery_rate": null
+    },
+    {
+      "agent": "autonomous",
+      "seed": 3,
+      "faults": true,
+      "runs": 10,
+      "success_rate": 1.0,
+      "mean_steps_success": 29.0,
+      "mean_calls": 4.6,
+      "usd_per_task": 0.00022065000000000002,
+      "disturbed_runs": 10,
+      "recovery_rate": 1.0
+    },
+    {
+      "agent": "multi_agent",
+      "seed": 1,
+      "faults": false,
+      "runs": 10,
+      "success_rate": 1.0,
+      "mean_steps_success": 10.7,
+      "mean_calls": 32.1,
+      "usd_per_task": 0.0006331199999999999,
+      "disturbed_runs": 0,
+      "recovery_rate": null
+    },
+    {
+      "agent": "multi_agent",
+      "seed": 1,
+      "faults": true,
+      "runs": 10,
+      "success_rate": 1.0,
+      "mean_steps_success": 10.7,
+      "mean_calls": 32.1,
+      "usd_per_task": 0.0006331199999999999,
+      "disturbed_runs": 9,
+      "recovery_rate": 1.0
+    },
+    {
+      "agent": "multi_agent",
+      "seed": 2,
+      "faults": false,
+      "runs": 10,
+      "success_rate": 1.0,
+      "mean_steps_success": 20.9,
+      "mean_calls": 62.7,
+      "usd_per_task": 0.001575435,
+      "disturbed_runs": 0,
+      "recovery_rate": null
+    },
+    {
+      "agent": "multi_agent",
+      "seed": 2,
+      "faults": true,
+      "runs": 10,
+      "success_rate": 0.9,
+      "mean_steps_success": 21.11,
+      "mean_calls": 60.6,
+      "usd_per_task": 0.001524255,
+      "disturbed_runs": 10,
+      "recovery_rate": 0.9
+    },
+    {
+      "agent": "multi_agent",
+      "seed": 3,
+      "faults": false,
+      "runs": 10,
+      "success_rate": 1.0,
+      "mean_steps_success": 20.8,
+      "mean_calls": 62.4,
+      "usd_per_task": 0.00193329,
+      "disturbed_runs": 0,
+      "recovery_rate": null
+    },
+    {
+      "agent": "multi_agent",
+      "seed": 3,
+      "faults": true,
+      "runs": 10,
+      "success_rate": 1.0,
+      "mean_steps_success": 20.8,
+      "mean_calls": 62.4,
+      "usd_per_task": 0.0019314749999999998,
+      "disturbed_runs": 10,
+      "recovery_rate": 1.0
+    },
+    {
+      "agent": "utility",
+      "seed": 1,
+      "faults": false,
+      "runs": 10,
+      "success_rate": 1.0,
+      "mean_steps_success": 10.0,
+      "mean_calls": 0.0,
+      "usd_per_task": 0.0,
+      "disturbed_runs": 0,
+      "recovery_rate": null
+    },
+    {
+      "agent": "utility",
+      "seed": 1,
+      "faults": true,
+      "runs": 10,
+      "success_rate": 1.0,
+      "mean_steps_success": 10.0,
+      "mean_calls": 0.0,
+      "usd_per_task": 0.0,
+      "disturbed_runs": 8,
+      "recovery_rate": 1.0
+    },
+    {
+      "agent": "utility",
+      "seed": 2,
+      "faults": false,
+      "runs": 10,
+      "success_rate": 1.0,
+      "mean_steps_success": 19.0,
+      "mean_calls": 0.0,
+      "usd_per_task": 0.0,
+      "disturbed_runs": 0,
+      "recovery_rate": null
+    },
+    {
+      "agent": "utility",
+      "seed": 2,
+      "faults": true,
+      "runs": 10,
+      "success_rate": 0.9,
+      "mean_steps_success": 19.0,
+      "mean_calls": 0.0,
+      "usd_per_task": 0.0,
+      "disturbed_runs": 10,
+      "recovery_rate": 0.9
+    },
+    {
+      "agent": "utility",
+      "seed": 3,
+      "faults": false,
+      "runs": 10,
+      "success_rate": 1.0,
+      "mean_steps_success": 20.0,
+      "mean_calls": 0.0,
+      "usd_per_task": 0.0,
+      "disturbed_runs": 0,
+      "recovery_rate": null
+    },
+    {
+      "agent": "utility",
+      "seed": 3,
+      "faults": true,
+      "runs": 10,
+      "success_rate": 1.0,
+      "mean_steps_success": 20.0,
+      "mean_calls": 0.0,
+      "usd_per_task": 0.0,
+      "disturbed_runs": 10,
+      "recovery_rate": 1.0
+    }
+  ],
+  "replan_distribution": {
+    "seed1_clean": {
+      "0": 10
+    },
+    "seed1_fault": {
+      "0": 10
+    },
+    "seed2_clean": {
+      "0": 1,
+      "1": 9
+    },
+    "seed2_fault": {
+      "0": 1,
+      "1": 9
+    },
+    "seed3_clean": {
+      "0": 2,
+      "1": 8
+    },
+    "seed3_fault": {
+      "1": 2,
+      "2": 8
+    }
+  },
+  "scarce_energy": [
+    {
+      "seed": 1,
+      "energy": 11,
+      "agent": "goal_based",
+      "success_rate": 1.0
+    },
+    {
+      "seed": 1,
+      "energy": 11,
+      "agent": "utility",
+      "success_rate": 1.0
+    },
+    {
+      "seed": 2,
+      "energy": 20,
+      "agent": "goal_based",
+      "success_rate": 0.1
+    },
+    {
+      "seed": 2,
+      "energy": 20,
+      "agent": "utility",
+      "success_rate": 1.0
+    },
+    {
+      "seed": 3,
+      "energy": 21,
+      "agent": "goal_based",
+      "success_rate": 0.2
+    },
+    {
+      "seed": 3,
+      "energy": 21,
+      "agent": "utility",
+      "success_rate": 1.0
+    }
+  ],
+  "optimal": {
+    "1": {
+      "clean": [
+        "move right",
+        "move right",
+        "pick",
+        "move down",
+        "move down",
+        "move down",
+        "move down",
+        "move right",
+        "move right",
+        "drop"
+      ],
+      "fault": [
+        "move right",
+        "move right",
+        "pick",
+        "move down",
+        "move down",
+        "move down",
+        "move down",
+        "move right",
+        "move right",
+        "drop"
+      ]
+    },
+    "2": {
+      "clean": [
+        "move down",
+        "move down",
+        "move down",
+        "move down",
+        "pick",
+        "move up",
+        "move up",
+        "move right",
+        "move right",
+        "move right",
+        "move up",
+        "move up",
+        "move right",
+        "pick",
+        "move down",
+        "move down",
+        "move down",
+        "move down",
+        "drop"
+      ],
+      "fault": [
+        "move down",
+        "move down",
+        "move down",
+        "move down",
+        "pick",
+        "move up",
+        "move up",
+        "move right",
+        "move right",
+        "move right",
+        "move up",
+        "move up",
+        "move right",
+        "pick",
+        "move down",
+        "move down",
+        "move down",
+        "move down",
+        "drop"
+      ]
+    },
+    "3": {
+      "clean": [
+        "move down",
+        "move down",
+        "pick",
+        "move down",
+        "move down",
+        "move right",
+        "move right",
+        "pick",
+        "move up",
+        "move up",
+        "move up",
+        "move up",
+        "move right",
+        "move right",
+        "move down",
+        "move down",
+        "pick",
+        "move down",
+        "move down",
+        "drop"
+      ],
+      "fault": [
+        "move down",
+        "move down",
+        "pick",
+        "move down",
+        "move down",
+        "move right",
+        "move right",
+        "pick",
+        "move up",
+        "move up",
+        "move up",
+        "move up",
+        "move right",
+        "move right",
+        "move down",
+        "move down",
+        "pick",
+        "move up",
+        "move up",
+        "drop"
+      ]
+    }
+  }
+}

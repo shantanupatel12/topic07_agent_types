@@ -1,0 +1,174 @@
+{
+  "provider": "offline",
+  "model": "offline-simulator",
+  "agent": "reactive",
+  "ok": false,
+  "steps": 30,
+  "calls": 0,
+  "usd": 0.0,
+  "faults_fired": 10,
+  "goal_changed": false,
+  "log": [
+    {
+      "action": "move right",
+      "result": "at (1, 0)"
+    },
+    {
+      "action": "move right",
+      "result": "wall"
+    },
+    {
+      "action": "move right",
+      "result": "wall"
+    },
+    {
+      "action": "move right",
+      "result": "wall"
+    },
+    {
+      "action": "move right",
+      "result": "wall"
+    },
+    {
+      "action": "move right",
+      "result": "wall"
+    },
+    {
+      "action": "move right",
+      "result": "wall"
+    },
+    {
+      "event": "sensor_error",
+      "step": 7
+    },
+    {
+      "action": "move right",
+      "result": "wall"
+    },
+    {
+      "action": "move right",
+      "result": "wall"
+    },
+    {
+      "action": "move right",
+      "result": "wall"
+    },
+    {
+      "action": "move right",
+      "result": "wall"
+    },
+    {
+      "action": "move right",
+      "result": "wall"
+    },
+    {
+      "action": "move right",
+      "result": "wall"
+    },
+    {
+      "action": "move right",
+      "result": "wall"
+    },
+    {
+      "event": "sensor_error",
+      "step": 14
+    },
+    {
+      "action": "move right",
+      "result": "wall"
+    },
+    {
+      "action": "move right",
+      "result": "wall"
+    },
+    {
+      "action": "move right",
+      "result": "wall"
+    },
+    {
+      "event": "sensor_error",
+      "step": 17
+    },
+    {
+      "event": "sensor_error",
+      "step": 17
+    },
+    {
+      "action": "move right",
+      "result": "wall"
+    },
+    {
+      "event": "sensor_error",
+      "step": 18
+    },
+    {
+      "action": "move right",
+      "result": "wall"
+    },
+    {
+      "action": "move right",
+      "result": "wall"
+    },
+    {
+      "action": "move right",
+      "result": "wall"
+    },
+    {
+      "event": "sensor_error",
+      "step": 21
+    },
+    {
+      "event": "sensor_error",
+      "step": 21
+    },
+    {
+      "event": "sensor_error",
+      "step": 21
+    },
+    {
+      "action": "move right",
+      "result": "wall"
+    },
+    {
+      "event": "sensor_error",
+      "step": 22
+    },
+    {
+      "action": "move right",
+      "result": "wall"
+    },
+    {
+      "action": "move right",
+      "result": "wall"
+    },
+    {
+      "action": "move right",
+      "result": "wall"
+    },
+    {
+      "event": "sensor_error",
+      "step": 25
+    },
+    {
+      "action": "move right",
+      "result": "wall"
+    },
+    {
+      "action": "move right",
+      "result": "wall"
+    },
+    {
+      "action": "move right",
+      "result": "wall"
+    },
+    {
+      "action": "move right",
+      "result": "wall"
+    },
+    {
+      "action": "move right",
+      "result": "wall"
+    }
+  ],
+  "extra": {}
+}
